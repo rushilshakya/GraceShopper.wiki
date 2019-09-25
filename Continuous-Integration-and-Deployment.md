@@ -17,10 +17,10 @@ CI / CD
   * > heroku run bash
   * > npm run seed
 * Add environmental vars for google stuff
-  ￼![heroku environment variables](https://raw.githubusercontent.com/rushilshakya/GraceShopper/dev/img/googleOauthConfig.jpg)
+  ￼![heroku environment variables](https://raw.githubusercontent.com/rushilshakya/GraceShopper/dev/img/herokuEnv.jpg)
 
 * In google app, add the callback url and base url of our heroku app
-  ￼![google console](https://raw.githubusercontent.com/rushilshakya/GraceShopper/dev/img/herokuEnv.jpg)
+  ￼![google console](https://raw.githubusercontent.com/rushilshakya/GraceShopper/dev/img/googleOauthConfig.jpg)
 
 Continuous Integration
 
